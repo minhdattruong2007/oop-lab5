@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1779455918 source:c:\users\123\desktop\new folder\lab5bai3\src\sinhvien.cpp
+	"SinhVien.h"
+
+1779455918 c:\users\123\desktop\new folder\lab5bai3\include\sinhvien.h
+	<iostream>
+	<string>
+
+1779456132 source:c:\users\123\desktop\new folder\lab5bai3\src\svcd.cpp
+	"SVCD.h"
+
+1779455918 c:\users\123\desktop\new folder\lab5bai3\include\svcd.h
+	"SinhVien.h"
+
+1779455918 source:c:\users\123\desktop\new folder\lab5bai3\src\main.cpp
+	<iostream>
+	<vector>
+	"SVCD.h"
+	"SVDH.h"
+
+1779456132 c:\users\123\desktop\new folder\lab5bai3\include\svdh.h
+	"SinhVien.h"
+
+1779456101 source:c:\users\123\desktop\new folder\lab5bai3\src\svdh.cpp
+	"SVDH.h"
+

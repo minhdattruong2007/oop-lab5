@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1779458013 source:c:\users\123\desktop\new folder\lab5bai4\src\kiemchungvien.cpp
+	"KiemChungVien.h"
+
+1779458013 c:\users\123\desktop\new folder\lab5bai4\include\kiemchungvien.h
+	"NhanVien.h"
+
+1779458012 c:\users\123\desktop\new folder\lab5bai4\include\nhanvien.h
+	<iostream>
+	<string>
+
+1779458012 source:c:\users\123\desktop\new folder\lab5bai4\src\laptrinhvien.cpp
+	"LapTrinhVien.h"
+
+1779458013 c:\users\123\desktop\new folder\lab5bai4\include\laptrinhvien.h
+	"NhanVien.h"
+
+1779458012 source:c:\users\123\desktop\new folder\lab5bai4\src\main.cpp
+	<iostream>
+	<vector>
+	"LapTrinhVien.h"
+	"KiemChungVien.h"
+
+1779458012 source:c:\users\123\desktop\new folder\lab5bai4\src\nhanvien.cpp
+	"NhanVien.h"
+

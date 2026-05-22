@@ -1,0 +1,51 @@
+# depslib dependency file v1.0
+1779375584 source:c:\users\123\desktop\oop_lab5\src\main.cpp
+	<iostream>
+	<vector>
+	"NVSanXuat.h"
+	"NVVanPhong.h"
+
+1779372826 source:c:\users\123\desktop\oop_lab5\src\nhanvien.cpp
+	"NhanVien.h"
+
+1779373082 c:\users\123\desktop\oop_lab5\include\nhanvien.h
+	<iostream>
+	<string>
+
+1779373712 source:c:\users\123\desktop\oop_lab5\src\nvsanxuat.cpp
+	"NVSanXuat.h"
+
+1779372939 c:\users\123\desktop\oop_lab5\include\nvsanxuat.h
+	<NhanVien.h>
+
+1779375125 source:c:\users\123\desktop\oop_lab5\src\nvvanphong.cpp
+	"NVVanPhong.h"
+
+1779374697 c:\users\123\desktop\oop_lab5\include\nvvanphong.h
+	<NhanVien.h>
+
+1779375584 source:c:\users\123\desktop\new folder\oop_lab5\src\main.cpp
+	<iostream>
+	<vector>
+	"NVSanXuat.h"
+	"NVVanPhong.h"
+
+1779372939 c:\users\123\desktop\new folder\oop_lab5\include\nvsanxuat.h
+	<NhanVien.h>
+
+1779373082 c:\users\123\desktop\new folder\oop_lab5\include\nhanvien.h
+	<iostream>
+	<string>
+
+1779374697 c:\users\123\desktop\new folder\oop_lab5\include\nvvanphong.h
+	<NhanVien.h>
+
+1779375986 source:c:\users\123\desktop\new folder\oop_lab5\src\nhanvien.cpp
+	"NhanVien.h"
+
+1779440001 source:c:\users\123\desktop\new folder\oop_lab5\src\nvsanxuat.cpp
+	"NVSanXuat.h"
+
+1779375125 source:c:\users\123\desktop\new folder\oop_lab5\src\nvvanphong.cpp
+	"NVVanPhong.h"
+

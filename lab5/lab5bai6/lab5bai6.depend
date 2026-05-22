@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1779459515 source:c:\users\123\desktop\new folder\lab5bai6\src\kh_a.cpp
+	"KH_A.h"
+
+1779459514 c:\users\123\desktop\new folder\lab5bai6\include\kh_a.h
+	"KhachHang.h"
+
+1779459515 c:\users\123\desktop\new folder\lab5bai6\include\khachhang.h
+	<iostream>
+	<string>
+
+1779459515 source:c:\users\123\desktop\new folder\lab5bai6\src\kh_b.cpp
+	"KH_B.h"
+	<algorithm>
+
+1779459515 c:\users\123\desktop\new folder\lab5bai6\include\kh_b.h
+	"KhachHang.h"
+
+1779459514 source:c:\users\123\desktop\new folder\lab5bai6\src\kh_c.cpp
+	"KH_C.h"
+
+1779459515 c:\users\123\desktop\new folder\lab5bai6\include\kh_c.h
+	"KhachHang.h"
+
+1779459515 source:c:\users\123\desktop\new folder\lab5bai6\src\khachhang.cpp
+	"KhachHang.h"
+
+1779459515 source:c:\users\123\desktop\new folder\lab5bai6\src\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	"KH_A.h"
+	"KH_B.h"
+	"KH_C.h"
+

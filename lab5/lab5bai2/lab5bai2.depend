@@ -1,0 +1,51 @@
+# depslib dependency file v1.0
+1779452469 source:c:\users\123\desktop\new folder\lab5bai2\src\giaodich.cpp
+	"GiaoDich.h"
+
+1779452469 c:\users\123\desktop\new folder\lab5bai2\include\giaodich.h
+	<iostream>
+	<string>
+
+1779446961 source:c:\users\123\desktop\new folder\lab5bai2\src\giaodichcanho.cpp
+	"GiaoDichCanHo.h"
+
+1779446805 c:\users\123\desktop\new folder\lab5bai2\include\giaodichcanho.h
+	"GiaoDich.h"
+
+1779446961 source:c:\users\123\desktop\new folder\lab5bai2\src\giaodichdat.cpp
+	"GiaoDichDat.h"
+
+1779446805 c:\users\123\desktop\new folder\lab5bai2\include\giaodichdat.h
+	"GiaoDich.h"
+
+1779446961 source:c:\users\123\desktop\new folder\lab5bai2\src\giaodichnhapho.cpp
+	"GiaoDichNhaPho.h"
+
+1779446805 c:\users\123\desktop\new folder\lab5bai2\include\giaodichnhapho.h
+	"GiaoDich.h"
+
+1779452469 source:c:\users\123\desktop\new folder\lab5bai2\src\main.cpp
+	<iostream>
+	<vector>
+	"Dat.h"
+	"NhaPho.h"
+	"CanHo.h"
+
+1779452469 source:c:\users\123\desktop\new folder\lab5bai2\src\canho.cpp
+	"CanHo.h"
+
+1779452469 c:\users\123\desktop\new folder\lab5bai2\include\canho.h
+	"GiaoDich.h"
+
+1779452469 source:c:\users\123\desktop\new folder\lab5bai2\src\dat.cpp
+	"Dat.h"
+
+1779452469 c:\users\123\desktop\new folder\lab5bai2\include\dat.h
+	"GiaoDich.h"
+
+1779452469 c:\users\123\desktop\new folder\lab5bai2\include\nhapho.h
+	"GiaoDich.h"
+
+1779452469 source:c:\users\123\desktop\new folder\lab5bai2\src\nhapho.cpp
+	"NhaPho.h"
+
